@@ -52,12 +52,12 @@ namespace CoolapkUWP.ViewModels.SettingsPages
 
         public int SelectedTheme
         {
-            get => 2 - (int)ThemeHelper.ActualTheme;
+            get => ElementTheme.Dark - ThemeHelper.ActualTheme;
             set
             {
                 if (SelectedTheme != value)
                 {
-                    ThemeHelper.RootTheme = (ElementTheme)(2 - value);
+                    ThemeHelper.RootTheme = ElementTheme.Dark - value;
                     RaisePropertyChangedEvent();
                 }
             }
