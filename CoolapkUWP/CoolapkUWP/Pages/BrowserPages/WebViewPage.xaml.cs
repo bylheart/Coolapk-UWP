@@ -1,4 +1,5 @@
 ﻿using CoolapkUWP.Controls;
+using CoolapkUWP.Controls.Dialogs;
 using CoolapkUWP.Helpers;
 using CoolapkUWP.ViewModels.BrowserPages;
 using Microsoft.Toolkit.Uwp.UI;

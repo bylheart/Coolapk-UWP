@@ -8,7 +8,7 @@ using Windows.Web.Http.Filters;
 
 // https://go.microsoft.com/fwlink/?LinkId=234238 上介绍了“内容对话框”项模板
 
-namespace CoolapkUWP.Controls
+namespace CoolapkUWP.Controls.Dialogs
 {
     public sealed partial class LoginDialog : ContentDialog
     {
